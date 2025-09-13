@@ -1,0 +1,44 @@
+{
+  "monitor": {
+    "interval": 30,
+    "timeout": 10,
+    "retries": 3,
+    "concurrent_checks": 5
+  },
+  "proxies": [
+    {
+      "name": "代理服务器1",
+      "type": "http",
+      "host": "proxy1.example.com",
+      "port": 8080,
+      "username": "",
+      "password": "",
+      "enabled": true
+    },
+    {
+      "name": "代理服务器2",
+      "type": "socks5",
+      "host": "proxy2.example.com",
+      "port": 1080,
+      "username": "",
+      "password": "",
+      "enabled": true
+    }
+  ],
+  "test_urls": [
+    "http://httpbin.org/ip",
+    "https://httpbin.org/user-agent",
+    "http://www.google.com"
+  ],
+  "alerts": {
+    "response_time_threshold": 5000,
+    "failure_rate_threshold": 20,
+    "enable_email": false,
+    "email_recipients": []
+  },
+  "logging": {
+    "level": "INFO",
+    "max_file_size": "10MB",
+    "backup_count": 5
+  }
+}
